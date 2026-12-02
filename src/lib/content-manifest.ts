@@ -39,6 +39,7 @@ export const contentManifest = {
   stories: [
   "a-day-later",
   "a-name-for-the-kitchen",
+  "all-at-once",
   "chapati-and-rolex",
   "first-kitchen-memory",
   "growing-up-in-uganda",
