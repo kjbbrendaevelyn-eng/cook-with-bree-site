@@ -50,6 +50,7 @@ export const contentManifest = {
   "the-recipe-leaves-the-room",
   "thirty-days",
   "through-the-ceiling",
+  "until-it-rose",
   "why-i-cook"
 ],
 } as const;
