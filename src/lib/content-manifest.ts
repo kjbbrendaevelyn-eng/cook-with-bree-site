@@ -31,6 +31,7 @@ export const contentManifest = {
   "roasted-beef-luwombo",
   "samosas",
   "sandwich-bread",
+  "scones",
   "stir-fried-pork-with-cabbage",
   "thumbprint-cookies",
   "vanilla-cake"
