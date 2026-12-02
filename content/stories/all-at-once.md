@@ -9,7 +9,7 @@ emoji: "🔥"
 
 The chairs have names. The kitchen, finally, has a volume.
 
-**Jordan** is fifteen, and fifteen eats like they mean it. A real plate. Enough of it. Something with a crust, a sauce, a reason to come back for more. **Elli** is two, and two wants the spoon, the steam, and whatever is closest to the edge of the board. **Riley** is six months, and six months turns a sizzle into a whole event. My spouse and I pass the baby, the plate, and the salt, sometimes in the same minute.
+**Jordan** is fifteen, and fifteen eats like they mean it. A real plate. Enough of it. Something with a crust, a sauce, a reason to come back for more. **Elli** is two, and two wants the spoon, the steam, and whatever is closest to the edge of the board. **Riley** is six months, and six months turns a sizzle into a whole event. My husband and I pass the baby, the plate, and the salt, sometimes in the same minute.
 
 This is the good kind of loud.
 
